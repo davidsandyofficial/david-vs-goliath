@@ -30,6 +30,14 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000/.
 
+## Attribution & Embedding
+
+If you host, fork, or embed this game, please keep the visible attribution link to the original live page on my site. When you embed it in an iframe, add this credit below the iframe:
+
+```html
+<p><a href="https://davidsandyofficial.com/app/david-goliath/">David vs. Goliath</a> by David Sandy, originally published on <a href="https://davidsandyofficial.com/">davidsandyofficial.com</a>.</p>
+```
+
 ## License
 
 MIT. See [LICENSE](LICENSE). Third-party assets are credited in [CREDITS.md](CREDITS.md).
